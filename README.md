@@ -157,9 +157,9 @@ More building, hosting, and coordinating over at **[mohdaslam.dev/work](https://
 <sub>Auto-updated daily by a GitHub Action — latest activity across my repos.</sub>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#17](https://github.com/TeckTinkerere/ROUTR/pull/17) in [TeckTinkerere/ROUTR](https://github.com/TeckTinkerere/ROUTR)
-2. 🎉 Merged PR [#19](https://github.com/TeckTinkerere/ROUTR/pull/19) in [TeckTinkerere/ROUTR](https://github.com/TeckTinkerere/ROUTR)
-3. 💪 Opened PR [#19](https://github.com/TeckTinkerere/ROUTR/pull/19) in [TeckTinkerere/ROUTR](https://github.com/TeckTinkerere/ROUTR)
+1. 💪 Opened PR [#21](https://github.com/TeckTinkerere/ROUTR/pull/21) in [TeckTinkerere/ROUTR](https://github.com/TeckTinkerere/ROUTR)
+2. 🎉 Merged PR [#20](https://github.com/TeckTinkerere/ROUTR/pull/20) in [TeckTinkerere/ROUTR](https://github.com/TeckTinkerere/ROUTR)
+3. 💪 Opened PR [#20](https://github.com/TeckTinkerere/ROUTR/pull/20) in [TeckTinkerere/ROUTR](https://github.com/TeckTinkerere/ROUTR)
 4. 💪 Opened PR [#18](https://github.com/TeckTinkerere/ROUTR/pull/18) in [TeckTinkerere/ROUTR](https://github.com/TeckTinkerere/ROUTR)
 5. 💪 Opened PR [#17](https://github.com/TeckTinkerere/ROUTR/pull/17) in [TeckTinkerere/ROUTR](https://github.com/TeckTinkerere/ROUTR)
 <!--END_SECTION:activity-->
